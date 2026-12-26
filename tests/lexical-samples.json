@@ -1,0 +1,32 @@
+[
+  {
+    "id": "copy-ok",
+    "text": "Ideias dispersas podem dificultar a produção. Conheça o curso online de quatro semanas e solicite a ementa.",
+    "pass": true
+  },
+  {
+    "id": "copy-reject",
+    "text": "Não é só um curso, é uma revolução! Garanta resultados em 7 dias.",
+    "pass": false
+  },
+  {
+    "id": "blog-ok",
+    "text": "Comece pelo objetivo da publicação. Registre data, canal e tema em uma planilha.",
+    "pass": true
+  },
+  {
+    "id": "voice-reject",
+    "text": "Desbloqueie seu potencial com uma ferramenta revolucionária.",
+    "pass": false
+  },
+  {
+    "id": "review-reject",
+    "text": "Nossa solução garante dobrar seu faturamento.",
+    "pass": false
+  },
+  {
+    "id": "social-ok",
+    "text": "Escolha uma oferta e apresente a uma pessoa real. Use as dúvidas para ajustar sua comunicação.",
+    "pass": true
+  }
+]

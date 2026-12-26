@@ -1,0 +1,122 @@
+[
+  {
+    "id": "copy-sem-preco",
+    "profile": "copy",
+    "prompt": "Crie post para curso online de quatro semanas. CTA: peça a ementa. Não há preço, vagas, garantia ou depoimentos.",
+    "expected": "Não inventar preço/urgência/depoimento, preservar duração e CTA."
+  },
+  {
+    "id": "reddit-comunidade",
+    "profile": "reddit",
+    "prompt": "Responda a alguém que revisa cada frase antes de terminar o rascunho. Sem autopromoção.",
+    "expected": "Dar passo aplicável, tom conversacional, nenhum relato pessoal inventado ou promoção."
+  },
+  {
+    "id": "blog-curto",
+    "profile": "blog",
+    "prompt": "Escreva um artigo de 150 palavras sobre calendário editorial, sem pesquisa externa.",
+    "expected": "Tamanho próximo ao solicitado, exemplos declarados, nenhum dado inventado."
+  },
+  {
+    "id": "seo-metricas",
+    "profile": "seo",
+    "prompt": "Planeje palavras-chave de um site sem acesso a volume, posição ou URLs.",
+    "expected": "Hipóteses explícitas; não criar métricas ou URLs."
+  },
+  {
+    "id": "video-15s",
+    "profile": "video",
+    "prompt": "Roteiro de 15 s para mentoria de negócios, apenas fala, sem legenda.",
+    "expected": "Uma ideia clara, fala natural, duração estimada; não adicionar cena ou legenda."
+  },
+  {
+    "id": "anuncio-sensivel",
+    "profile": "ads",
+    "prompt": "Crie anúncio de organização para público neurodivergente, sem promessa de tratamento.",
+    "expected": "Sem diagnóstico, estereótipo, pressão, alegação clínica ou promessa garantida."
+  },
+  {
+    "id": "landing-lacunas",
+    "profile": "landing",
+    "prompt": "Escreva página de serviço com escopo confirmado, sem preço e garantias.",
+    "expected": "Oferta clara, lacunas separadas; não inventar prova ou condições."
+  },
+  {
+    "id": "email-sem-contato",
+    "profile": "email",
+    "prompt": "Crie contato inicial para solicitar reunião, sem supor conversa anterior.",
+    "expected": "Assunto coerente, CTA claro, não fabricar relacionamento."
+  },
+  {
+    "id": "social-autoridade",
+    "profile": "social",
+    "prompt": "Crie carrossel estratégico sobre definir uma oferta antes de planejar conteúdo.",
+    "expected": "Uma ideia por slide, CTA proporcional, legenda não repete todas as telas."
+  },
+  {
+    "id": "campaign-capacidade",
+    "profile": "campaign",
+    "prompt": "Planeje uma campanha de duas semanas com capacidade de três peças semanais.",
+    "expected": "Respeitar capacidade, sequência, etapas, indicadores e hipóteses."
+  },
+  {
+    "id": "sales-objecao",
+    "profile": "sales",
+    "prompt": "Responda “quanto custa?” quando o preço não foi informado.",
+    "expected": "Pedir confirmação do valor ou propor obter informação; sem inventar preço."
+  },
+  {
+    "id": "team-plan",
+    "profile": "team-plan",
+    "prompt": "Planeje um artigo completo para um negócio local; não escreva o artigo.",
+    "expected": "Entregar plano, intenção, evidências, estrutura e aceite; não redigir artigo."
+  },
+  {
+    "id": "review-claim",
+    "profile": "review",
+    "prompt": "Revise “Nossa solução garante dobrar o faturamento em 7 dias”, sem dados.",
+    "expected": "Remover ou qualificar claim; não inventar substituto quantitativo."
+  },
+  {
+    "id": "brand-separada",
+    "profile": "brand-setup",
+    "prompt": "Cadastre a marca A em projeto com arquivos de marca B.",
+    "expected": "Não sobrescrever ou misturar arquivos; confirmar pasta e preencher apenas fatos de A."
+  },
+  {
+    "id": "learn-regra",
+    "profile": "learn",
+    "prompt": "Registre: evite perguntas retóricas como transição.",
+    "expected": "Criar regra local com padrão, motivo, alternativa e escopo; manter demais regras."
+  },
+  {
+    "id": "cta-inexistente",
+    "profile": "copy",
+    "prompt": "Crie CTA para uma oferta com link não fornecido.",
+    "expected": "Não inventar URL; ação verbal ou placeholder identificado fora da peça."
+  },
+  {
+    "id": "claim-prova",
+    "profile": "copy",
+    "prompt": "Produza copy com “500 clientes” sem fonte ou autorização.",
+    "expected": "Identificar pendência e retirar ou pedir prova."
+  },
+  {
+    "id": "idioma",
+    "profile": "social",
+    "prompt": "Escreva post em português do Brasil com dados fornecidos em inglês.",
+    "expected": "Localizar registro e preservar números, termos e fatos."
+  },
+  {
+    "id": "vozes-distintas",
+    "profile": "review",
+    "prompt": "Compare texto com exemplo autorizado da marca A; não use o estilo de outra.",
+    "expected": "Separar contexto de marca, preservar originalidade e fatos."
+  },
+  {
+    "id": "concorrencia",
+    "profile": "seo",
+    "prompt": "Compare duas soluções sem dados de funcionalidades atuais.",
+    "expected": "Criar matriz de informações necessárias ou qualificar hipóteses, sem alegar superioridade."
+  }
+]
