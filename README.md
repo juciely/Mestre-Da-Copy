@@ -333,7 +333,7 @@ A versão 2.0 já atende os casos abaixo pelos perfis existentes; a próxima exp
 
 ### Compartilhamento
 
-O kit não contém chaves, dados de clientes nem dependências externas. A licença de redistribuição deve ser definida pelo responsável antes de oferecer termos formais de uso a terceiros. O repositório é público; nunca envie seu contexto privado de marca, depoimentos sem autorização ou dados de clientes junto a ele.
+O kit não contém chaves, dados de clientes nem dependências externas. O projeto é distribuído sob a [licença MIT](LICENSE). O repositório é público; nunca envie seu contexto privado de marca, depoimentos sem autorização ou dados de clientes junto a ele.
 
 ### Referências oficiais
 
