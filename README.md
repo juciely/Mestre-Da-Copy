@@ -54,6 +54,19 @@ claude --plugin-dir .
 
 On Claude web, zip the `skills/copywriting-master` folder (keeping all its files together) and upload it as a skill. Slash commands and agents are Claude Code features.
 
+### Claude desktop app
+
+<p align="center"><img src="assets/claude-code-desktop-install.gif" alt="Six steps: copy the repository link on GitHub, add it as a plugin marketplace in Claude, install the plugin in the Code tab and run a skill" width="100%"></p>
+
+1. On this page, select **Code** and copy the HTTPS link.
+2. In the Claude desktop app, open **Customize > Plugins**.
+3. Select **Add > Add marketplace > Add from a repository**, paste the link and confirm.
+4. In the **Code** tab, start a local session, select **+** next to the prompt box, choose **Add plugins** and install `copywriting-master`.
+5. Type `/` and pick a skill, such as `/copywriting-master:social`.
+6. Describe what you need and send.
+
+The animation shows simplified mockups with an illustrative reply. Menu names may differ between app versions.
+
 ## Quick start
 
 ```text
