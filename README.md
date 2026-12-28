@@ -2,7 +2,7 @@
 
 # Copywriting Master: copywriting skills for Claude Code
 
-[![validate](https://github.com/juciely/copywriting-master/actions/workflows/validate.yml/badge.svg)](https://github.com/juciely/copywriting-master/actions/workflows/validate.yml)
+[![validate](https://github.com/juciely/Mestre-Da-Copy/actions/workflows/validate.yml/badge.svg)](https://github.com/juciely/Mestre-Da-Copy/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-3.0.0-informational)](CHANGELOG.md)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-e8a33d)](#installation)
@@ -13,7 +13,7 @@
 Copywriting Master is a free, open-source Claude Code plugin with 16 copywriting and content marketing skills. Save your brand context once, then ask for each piece without explaining your audience, offer and tone again.
 
 ```text
-/plugin install copywriting-master --marketplace juciely/copywriting-master
+/plugin install copywriting-master --marketplace juciely/Mestre-Da-Copy
 ```
 
 ## Why use it
@@ -34,21 +34,21 @@ Writers, freelancers, creators, marketing teams, founders and agencies who produ
 In Claude Code 2.1.275 or later:
 
 ```text
-/plugin install copywriting-master --marketplace juciely/copywriting-master
+/plugin install copywriting-master --marketplace juciely/Mestre-Da-Copy
 ```
 
 In earlier versions:
 
 ```text
-/plugin marketplace add juciely/copywriting-master
+/plugin marketplace add juciely/Mestre-Da-Copy
 /plugin install copywriting-master@copywriting-master
 ```
 
 Manual installation:
 
 ```bash
-git clone https://github.com/juciely/copywriting-master.git
-cd copywriting-master
+git clone https://github.com/juciely/Mestre-Da-Copy.git
+cd Mestre-Da-Copy
 claude --plugin-dir .
 ```
 
