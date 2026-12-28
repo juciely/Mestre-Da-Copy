@@ -1,0 +1,13 @@
+{
+  "name": "mestre-da-copy",
+  "owner": {
+    "name": "Juciely Soares de Souza"
+  },
+  "plugins": [
+    {
+      "name": "mestre-da-copy",
+      "source": "./",
+      "description": "16 skills de copywriting e marketing de conteúdo em português para Claude Code: anúncios, social, vídeo, e-mail, landing pages, SEO e revisão."
+    }
+  ]
+}

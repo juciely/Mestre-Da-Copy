@@ -1,5 +1,22 @@
 {
   "name": "mestre-da-copy",
   "version": "2.0.0",
-  "description": "Sistema editorial estratégico com 64 módulos de referência, roteamento seletivo, 15 perfis e quatro agentes."
+  "description": "16 skills de copywriting e marketing de conteúdo em português para Claude Code: anúncios, social, vídeo, e-mail, landing pages, SEO e revisão.",
+  "author": {
+    "name": "Juciely Soares de Souza",
+    "url": "https://majumarketing.com.br"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/juciely/Mestre-Da-Copy",
+  "repository": "https://github.com/juciely/Mestre-Da-Copy",
+  "keywords": [
+    "copywriting",
+    "marketing",
+    "content-marketing",
+    "seo",
+    "social-media",
+    "portuguese",
+    "pt-br",
+    "claude-code"
+  ]
 }

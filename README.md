@@ -1,11 +1,14 @@
-# Mestre da Copy 2.0
+# Mestre da Copy 2.0: skills de copywriting para Claude Code
 
-> Sistema editorial estratégico para Claude Code. Planeje, escreva, revise e adapte conteúdos com voz de marca, evidências e critérios de qualidade, usando contexto Markdown reutilizável.
+> **Mestre da Copy é um plugin gratuito e de código aberto (MIT) com 16 skills de copywriting e marketing de conteúdo em português brasileiro para Claude Code.** Planeje, escreva, revise e adapte anúncios, posts, carrosséis, roteiros de Reels, e-mails, landing pages e artigos SEO com voz de marca, evidências e critérios de qualidade.
+
+**English:** Mestre da Copy is an open-source (MIT) Claude Code plugin with 16 copywriting and content marketing skills written in Brazilian Portuguese: ads, social posts, short video scripts, email, landing pages, SEO and editorial review.
 
 **64 módulos de conhecimento · 15 perfis · 16 skills contando o núcleo · 4 agentes · 20 casos de teste comportamental**
 
 ## Índice
 
+- [Skills de copywriting incluídas](#skills-de-copywriting-incluídas)
 - [O que é e por que usar](#o-que-é-e-por-que-usar)
 - [Instalação passo a passo](#instalação-passo-a-passo)
 - [Primeiros 10 minutos](#primeiros-10-minutos)
@@ -16,7 +19,29 @@
 - [Antes e depois](#antes-e-depois)
 - [Personalização e aprendizado](#personalização-e-aprendizado)
 - [Como funciona](#como-funciona)
+- [Autoria](#autoria)
 - [Validação, limites e roadmap](#validação-limites-e-roadmap)
+
+## Skills de copywriting incluídas
+
+| Skill | Para que serve |
+|---|---|
+| `copy` | Copy comercial, ofertas e posicionamento |
+| `ads` | Anúncios para Meta Ads e Google Ads |
+| `landing` | Landing pages e páginas de vendas |
+| `email` | E-mail marketing |
+| `sales` | Mensagens comerciais, prospecção e objeções |
+| `social` | Posts, carrosséis e Stories |
+| `video` | Roteiros de Reels, Shorts e TikTok |
+| `blog` | Artigos de blog e guias |
+| `seo` | Pesquisa de palavras-chave e auditoria SEO |
+| `reddit` | Respostas em Reddit e comunidades |
+| `campaign` | Campanhas e calendário editorial |
+| `team-plan` | Planejamento editorial com agentes |
+| `brand-setup` | Cadastro de voz, público e oferta da marca |
+| `review` | Revisão editorial antes de publicar |
+| `learn` | Registro de regras a partir de feedback |
+| `mestre-da-copy` | Núcleo: tarefas híbridas e seleção de perfil |
 
 ## O que é e por que usar
 
@@ -30,12 +55,27 @@ O que esperar: briefing mais claro, seleção de framework coerente, copy pronta
 
 ### Opção A — Claude Code (recomendada para comandos e agentes)
 
+**Instalação em um passo** (Claude Code 2.1.275 ou mais recente), digitando dentro do Claude Code:
+
+```text
+/plugin install mestre-da-copy --marketplace juciely/Mestre-Da-Copy
+```
+
+Em versões anteriores:
+
+```text
+/plugin marketplace add juciely/Mestre-Da-Copy
+/plugin install mestre-da-copy@mestre-da-copy
+```
+
+**Instalação manual:**
+
 1. Instale o Claude Code conforme a [documentação oficial](https://code.claude.com/docs/en/overview) e confirme que o comando `claude` funciona no terminal.
 2. No GitHub, clique em **Code → Download ZIP** ou clone a pasta:
 
 ```bash
-git clone https://github.com/juciely/claudeskill.git
-cd claudeskill
+git clone https://github.com/juciely/Mestre-Da-Copy.git
+cd Mestre-Da-Copy
 ```
 
 3. Se baixou o ZIP, descompacte-o e abra um terminal dentro da pasta que contém `.claude-plugin`, `skills` e `agents`. Não execute de dentro da pasta `skills`.
@@ -47,13 +87,13 @@ claude --plugin-dir .
 
 5. No campo de mensagem do Claude Code, digite `/mestre-da-copy:brand-setup` e faça o primeiro cadastro. Para confirmar que os comandos foram reconhecidos, digite `/mestre-da-copy:` e procure os perfis.
 
-**Onde usar se os arquivos da sua marca estão em outro projeto?** Abra o terminal na pasta do projeto da marca e carregue o plugin usando o caminho absoluto da pasta `claudeskill`:
+**Onde usar se os arquivos da sua marca estão em outro projeto?** Abra o terminal na pasta do projeto da marca e carregue o plugin usando o caminho absoluto da pasta `Mestre-Da-Copy`:
 
 ```bash
-claude --plugin-dir /caminho/para/claudeskill
+claude --plugin-dir /caminho/para/Mestre-Da-Copy
 ```
 
-No Windows, por exemplo, use `claude --plugin-dir "C:\Projetos\claudeskill"` substituindo pelo caminho real. Os exemplos acima carregam o plugin para a sessão atual. Para instalação persistente via marketplace, consulte [Plugins no Claude Code](https://code.claude.com/docs/en/plugins); este repositório não precisa de um marketplace para funcionar localmente.
+No Windows, por exemplo, use `claude --plugin-dir "C:\Projetos\Mestre-Da-Copy"` substituindo pelo caminho real. Os exemplos acima carregam o plugin para a sessão atual. Para instalação persistente, use os comandos de marketplace no início desta seção.
 
 ### Opção B — Skill no Claude web
 
@@ -298,6 +338,10 @@ tests/                      # validação, 20 casos de teste e amostras lexicais
 | Pesquisa | Produto, fontes, claims, concorrência, entrevistas e contexto de marca |
 | Qualidade | Plano, revisão, rubrica, checagem, rejeição, aprendizagem e testes |
 
+## Autoria
+
+Criado por Juciely Soares de Souza (Maju), da [Maju Mídia](https://majumarketing.com.br).
+
 ## Validação, limites e roadmap
 
 Após clonar ou descompactar, execute:
@@ -309,6 +353,9 @@ python tests/validate.py
 A versão 2.0 passou por 129 verificações estáticas/lexicais e três simulações editoriais independentes. Os 64 módulos têm roteamento explícito. Os 20 casos de teste em `tests/editorial-fixtures.json` estão disponíveis para executar no Claude Code; não foram todos executados nativamente. Os testes lexicais não garantem qualidade comercial ou resultados de SEO.
 
 **Perguntas frequentes**
+
+- **Existem skills de copywriting em português para Claude Code?** Sim. O Mestre da Copy reúne 16, escritas em português brasileiro e distribuídas sob licença MIT.
+- **É gratuito?** O plugin é gratuito. O uso do Claude Code depende do seu plano ou da sua conta na Anthropic.
 
 - **Preciso carregar todos os módulos?** Não. O núcleo seleciona primários e condicionais conforme o perfil.
 - **Posso usar várias marcas?** Sim, mantendo contextos separados.
