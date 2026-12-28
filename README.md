@@ -1,8 +1,27 @@
+<p align="center"><img src="assets/banner.svg" alt="Copywriting Master: 16 copywriting skills for Claude Code" width="100%"></p>
+
 # Copywriting Master: copywriting skills for Claude Code
 
-> **Copywriting Master is a free, open-source (MIT) Claude Code plugin with 16 copywriting and content marketing skills.** Plan, write, review and adapt ads, social posts, carousels, short video scripts, emails, landing pages and SEO articles with brand voice, evidence and quality criteria.
+[![validate](https://github.com/juciely/copywriting-master/actions/workflows/validate.yml/badge.svg)](https://github.com/juciely/copywriting-master/actions/workflows/validate.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-3.0.0-informational)](CHANGELOG.md)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-e8a33d)](#installation)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-**64 knowledge modules · 15 profiles · 16 skills including the core · 4 agents · 20 behavioral test cases**
+> **Give Claude a brief and get copy you can publish: ads, social posts, video scripts, emails, landing pages and SEO articles, checked against your brand voice and your facts.**
+
+Copywriting Master is a free, open-source Claude Code plugin with 16 copywriting and content marketing skills. Save your brand context once, then ask for each piece without explaining your audience, offer and tone again.
+
+```text
+/plugin install copywriting-master --marketplace juciely/copywriting-master
+```
+
+## Why use it
+
+- **Your facts stay your facts.** The rules tell Claude not to invent prices, testimonials, results or urgency.
+- **Built for real formats.** 15 writing profiles cover ads, email, landing pages, social, video, SEO, Reddit and sales.
+- **Review before publishing.** A rejection gate catches clichés, unsupported claims and weak calls to action.
+- **Easy to inspect.** Plain Markdown and JSON, no hooks, no MCP servers, nothing runs on install. See [Security](SECURITY.md).
 
 Formerly published as Mestre da Copy (Portuguese). Copy is delivered in the language of your request.
 
@@ -123,6 +142,10 @@ The script runs static and lexical checks only. The 20 behavioral cases in `test
 ## Author
 
 Created by Juciely Soares de Souza (Maju), [Maju Mídia](https://majumarketing.com.br).
+
+## Contributing
+
+Issues and pull requests are welcome. Start with [CONTRIBUTING](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). If the plugin helps you, a star makes it easier for other people to find.
 
 ## License
 
