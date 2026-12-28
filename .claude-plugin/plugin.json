@@ -1,7 +1,7 @@
 {
   "name": "mestre-da-copy",
   "version": "2.0.0",
-  "description": "16 skills de copywriting e marketing de conteúdo em português para Claude Code: anúncios, social, vídeo, e-mail, landing pages, SEO e revisão.",
+  "description": "16 copywriting and content marketing skills for Claude Code: ads, social, video scripts, email, landing pages, SEO and editing. Built in Portuguese (PT-BR).",
   "author": {
     "name": "Juciely Soares de Souza",
     "url": "https://majumarketing.com.br"
@@ -17,6 +17,10 @@
     "social-media",
     "portuguese",
     "pt-br",
-    "claude-code"
+    "claude-code",
+    "ads",
+    "email-marketing",
+    "landing-page",
+    "multilingual"
   ]
 }

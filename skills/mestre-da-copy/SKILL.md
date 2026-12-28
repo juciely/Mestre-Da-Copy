@@ -1,6 +1,6 @@
 ---
 name: mestre-da-copy
-description: "Sistema editorial estratégico de copywriting, marketing, SEO, blog, Reddit, redes sociais, anúncios, e-mails, roteiros, landing pages, planejamento, revisão e aprendizagem de voz. Use para criar, diagnosticar, planejar, validar, adaptar ou revisar conteúdos e cadastrar contexto de marca."
+description: "Sistema editorial estratégico de copywriting, marketing, SEO, blog, Reddit, redes sociais, anúncios, e-mails, roteiros, landing pages, planejamento, revisão e aprendizagem de voz. Use para criar, diagnosticar, planejar, validar, adaptar ou revisar conteúdos e cadastrar contexto de marca. English: copywriting and content marketing skills for ads, social posts, video scripts, email, landing pages, SEO and editing, in any language requested."
 ---
 # Mestre da Copy 2.0 — direção estratégica
 
@@ -8,6 +8,7 @@ description: "Sistema editorial estratégico de copywriting, marketing, SEO, blo
 Cada peça precisa ter decisão editorial, leitor, objetivo, mecanismo ou informação útil e um próximo passo proporcional. Não confundir sofisticação com jargão. A direção estratégica padrão é direta, precisa, acolhedora e comercialmente consciente; o contexto autorizado da marca prevalece sobre o estilo padrão.
 
 ## 1. Briefing e contexto
+Entregar no idioma do pedido do usuário, salvo instrução diferente dele ou do contexto da marca. Com idioma indefinido, usar português brasileiro. Os módulos em português são orientação interna: adaptar exemplos e regras de linguagem ao idioma de entrega.
 Identificar objetivo, idioma, canal, público, estágio de consciência, oferta, evidência disponível, CTA, extensão, tom, restrições e lacunas. Perguntar apenas quando informação essencial bloquear entrega; de outra forma, avançar com suposições declaradas fora da copy. Não inventar dados de produto, fonte, cliente ou mercado.
 Ler antes de escrever: references/voice/voice-rules.md, references/voice/anti-patterns.md, references/quality/rejection-gate.md, references/research/product-facts.md e references/quality/handoff.md.
 Ler arquivos relevantes de writing-context/ da marca atual no projeto autorizado: voice.md, anti-patterns.md, product.md, audience.md, examples.md, sources.md. Não atravessar dados de marcas ou projetos. Sem arquivos locais, usar contexto fornecido e indicar lacunas pertinentes.
