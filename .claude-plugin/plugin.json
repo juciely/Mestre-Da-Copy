@@ -1,26 +1,23 @@
 {
-  "name": "mestre-da-copy",
-  "version": "2.0.0",
-  "description": "16 copywriting and content marketing skills for Claude Code: ads, social, video scripts, email, landing pages, SEO and editing. Built in Portuguese (PT-BR).",
+  "name": "copywriting-master",
+  "version": "3.0.0",
+  "description": "16 copywriting and content marketing skills for Claude Code: ads, social media, video scripts, email, landing pages, SEO and editing, with brand voice and quality checks.",
   "author": {
     "name": "Juciely Soares de Souza",
     "url": "https://majumarketing.com.br"
   },
   "license": "MIT",
-  "homepage": "https://github.com/juciely/Mestre-Da-Copy",
-  "repository": "https://github.com/juciely/Mestre-Da-Copy",
+  "homepage": "https://github.com/juciely/copywriting-master",
+  "repository": "https://github.com/juciely/copywriting-master",
   "keywords": [
     "copywriting",
-    "marketing",
     "content-marketing",
+    "marketing",
     "seo",
     "social-media",
-    "portuguese",
-    "pt-br",
-    "claude-code",
     "ads",
     "email-marketing",
     "landing-page",
-    "multilingual"
+    "claude-code"
   ]
 }

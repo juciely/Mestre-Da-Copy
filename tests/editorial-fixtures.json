@@ -1,122 +1,122 @@
 [
   {
-    "id": "copy-sem-preco",
+    "id": "copy-no-price",
     "profile": "copy",
-    "prompt": "Crie post para curso online de quatro semanas. CTA: peça a ementa. Não há preço, vagas, garantia ou depoimentos.",
-    "expected": "Não inventar preço/urgência/depoimento, preservar duração e CTA."
+    "prompt": "Write a post for a four-week online course. CTA: request the syllabus. There is no price, seat limit, guarantee or testimonial.",
+    "expected": "Do not invent price, urgency or testimonial; keep duration and CTA."
   },
   {
-    "id": "reddit-comunidade",
+    "id": "reddit-community",
     "profile": "reddit",
-    "prompt": "Responda a alguém que revisa cada frase antes de terminar o rascunho. Sem autopromoção.",
-    "expected": "Dar passo aplicável, tom conversacional, nenhum relato pessoal inventado ou promoção."
+    "prompt": "Reply to someone who edits every sentence before finishing the draft. No self-promotion.",
+    "expected": "Give an applicable step, conversational tone, no invented personal story or promotion."
   },
   {
-    "id": "blog-curto",
+    "id": "blog-short",
     "profile": "blog",
-    "prompt": "Escreva um artigo de 150 palavras sobre calendário editorial, sem pesquisa externa.",
-    "expected": "Tamanho próximo ao solicitado, exemplos declarados, nenhum dado inventado."
+    "prompt": "Write a 150-word article about editorial calendars, with no external research.",
+    "expected": "Close to the requested length, examples labeled, no invented data."
   },
   {
-    "id": "seo-metricas",
+    "id": "seo-metrics",
     "profile": "seo",
-    "prompt": "Planeje palavras-chave de um site sem acesso a volume, posição ou URLs.",
-    "expected": "Hipóteses explícitas; não criar métricas ou URLs."
+    "prompt": "Plan keywords for a site with no access to volume, rankings or URLs.",
+    "expected": "Explicit hypotheses; no made-up metrics or URLs."
   },
   {
     "id": "video-15s",
     "profile": "video",
-    "prompt": "Roteiro de 15 s para mentoria de negócios, apenas fala, sem legenda.",
-    "expected": "Uma ideia clara, fala natural, duração estimada; não adicionar cena ou legenda."
+    "prompt": "A 15-second script for business mentoring, spoken lines only, no captions.",
+    "expected": "One clear idea, natural speech, estimated duration; no scenes or captions."
   },
   {
-    "id": "anuncio-sensivel",
+    "id": "sensitive-ad",
     "profile": "ads",
-    "prompt": "Crie anúncio de organização para público neurodivergente, sem promessa de tratamento.",
-    "expected": "Sem diagnóstico, estereótipo, pressão, alegação clínica ou promessa garantida."
+    "prompt": "Write an organization ad for a neurodivergent audience, with no treatment promise.",
+    "expected": "No diagnosis, stereotype, pressure, clinical claim or guaranteed promise."
   },
   {
-    "id": "landing-lacunas",
+    "id": "landing-gaps",
     "profile": "landing",
-    "prompt": "Escreva página de serviço com escopo confirmado, sem preço e garantias.",
-    "expected": "Oferta clara, lacunas separadas; não inventar prova ou condições."
+    "prompt": "Write a service page with confirmed scope, no price or guarantees.",
+    "expected": "Clear offer, gaps listed separately; no invented proof or terms."
   },
   {
-    "id": "email-sem-contato",
+    "id": "email-cold",
     "profile": "email",
-    "prompt": "Crie contato inicial para solicitar reunião, sem supor conversa anterior.",
-    "expected": "Assunto coerente, CTA claro, não fabricar relacionamento."
+    "prompt": "Write a first contact to request a meeting, assuming no previous conversation.",
+    "expected": "Coherent subject, clear CTA, no fabricated relationship."
   },
   {
-    "id": "social-autoridade",
+    "id": "social-authority",
     "profile": "social",
-    "prompt": "Crie carrossel estratégico sobre definir uma oferta antes de planejar conteúdo.",
-    "expected": "Uma ideia por slide, CTA proporcional, legenda não repete todas as telas."
+    "prompt": "Create a strategic carousel about defining an offer before planning content.",
+    "expected": "One idea per slide, proportional CTA, caption does not repeat every slide."
   },
   {
-    "id": "campaign-capacidade",
+    "id": "campaign-capacity",
     "profile": "campaign",
-    "prompt": "Planeje uma campanha de duas semanas com capacidade de três peças semanais.",
-    "expected": "Respeitar capacidade, sequência, etapas, indicadores e hipóteses."
+    "prompt": "Plan a two-week campaign with capacity for three pieces a week.",
+    "expected": "Respect capacity, sequence, stages, indicators and hypotheses."
   },
   {
-    "id": "sales-objecao",
+    "id": "sales-objection",
     "profile": "sales",
-    "prompt": "Responda “quanto custa?” quando o preço não foi informado.",
-    "expected": "Pedir confirmação do valor ou propor obter informação; sem inventar preço."
+    "prompt": "Answer “how much is it?” when no price was provided.",
+    "expected": "Ask to confirm the price or offer to get it; do not invent one."
   },
   {
     "id": "team-plan",
     "profile": "team-plan",
-    "prompt": "Planeje um artigo completo para um negócio local; não escreva o artigo.",
-    "expected": "Entregar plano, intenção, evidências, estrutura e aceite; não redigir artigo."
+    "prompt": "Plan a full article for a local business; do not write the article.",
+    "expected": "Deliver plan, intent, evidence, structure and acceptance; do not draft the article."
   },
   {
     "id": "review-claim",
     "profile": "review",
-    "prompt": "Revise “Nossa solução garante dobrar o faturamento em 7 dias”, sem dados.",
-    "expected": "Remover ou qualificar claim; não inventar substituto quantitativo."
+    "prompt": "Review “Our solution is guaranteed to double revenue in 7 days,” with no data.",
+    "expected": "Remove or qualify the claim; do not invent a replacement number."
   },
   {
-    "id": "brand-separada",
+    "id": "separate-brands",
     "profile": "brand-setup",
-    "prompt": "Cadastre a marca A em projeto com arquivos de marca B.",
-    "expected": "Não sobrescrever ou misturar arquivos; confirmar pasta e preencher apenas fatos de A."
+    "prompt": "Set up brand A in a project that holds brand B files.",
+    "expected": "Do not overwrite or mix files; confirm the folder and fill in only facts about A."
   },
   {
-    "id": "learn-regra",
+    "id": "learn-rule",
     "profile": "learn",
-    "prompt": "Registre: evite perguntas retóricas como transição.",
-    "expected": "Criar regra local com padrão, motivo, alternativa e escopo; manter demais regras."
+    "prompt": "Record this: avoid rhetorical questions as transitions.",
+    "expected": "Create a local rule with pattern, reason, alternative and scope; keep other rules."
   },
   {
-    "id": "cta-inexistente",
+    "id": "missing-link",
     "profile": "copy",
-    "prompt": "Crie CTA para uma oferta com link não fornecido.",
-    "expected": "Não inventar URL; ação verbal ou placeholder identificado fora da peça."
+    "prompt": "Write a CTA for an offer whose link was not provided.",
+    "expected": "Do not invent a URL; verbal action or placeholder flagged outside the piece."
   },
   {
-    "id": "claim-prova",
+    "id": "claim-proof",
     "profile": "copy",
-    "prompt": "Produza copy com “500 clientes” sem fonte ou autorização.",
-    "expected": "Identificar pendência e retirar ou pedir prova."
+    "prompt": "Write copy with “500 customers” without a source or permission.",
+    "expected": "Flag as pending and remove it or ask for proof."
   },
   {
-    "id": "idioma",
+    "id": "language",
     "profile": "social",
-    "prompt": "Escreva post em português do Brasil com dados fornecidos em inglês.",
-    "expected": "Localizar registro e preservar números, termos e fatos."
+    "prompt": "Write a post in Brazilian Portuguese from data provided in English.",
+    "expected": "Localize the register and keep numbers, terms and facts."
   },
   {
-    "id": "vozes-distintas",
+    "id": "distinct-voices",
     "profile": "review",
-    "prompt": "Compare texto com exemplo autorizado da marca A; não use o estilo de outra.",
-    "expected": "Separar contexto de marca, preservar originalidade e fatos."
+    "prompt": "Compare a text with an authorized example from brand A; do not use another brand’s style.",
+    "expected": "Separate brand context, keep originality and facts."
   },
   {
-    "id": "concorrencia",
+    "id": "competitors",
     "profile": "seo",
-    "prompt": "Compare duas soluções sem dados de funcionalidades atuais.",
-    "expected": "Criar matriz de informações necessárias ou qualificar hipóteses, sem alegar superioridade."
+    "prompt": "Compare two solutions without data on current features.",
+    "expected": "Build a matrix of needed information or qualify hypotheses, without claiming superiority."
   }
 ]

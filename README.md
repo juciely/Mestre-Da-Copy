@@ -1,53 +1,44 @@
-**[English](README.md)** · [Português](README.pt-BR.md) · [Español](README.es.md)
+# Copywriting Master: copywriting skills for Claude Code
 
-# Mestre da Copy: copywriting skills for Claude Code
+> **Copywriting Master is a free, open-source (MIT) Claude Code plugin with 16 copywriting and content marketing skills.** Plan, write, review and adapt ads, social posts, carousels, short video scripts, emails, landing pages and SEO articles with brand voice, evidence and quality criteria.
 
-> **Mestre da Copy is a free, open-source (MIT) Claude Code plugin with 16 copywriting and content marketing skills.** Plan, write, review and adapt ads, social posts, carousels, short video scripts, emails, landing pages and SEO articles with brand voice, evidence and quality criteria.
+**64 knowledge modules · 15 profiles · 16 skills including the core · 4 agents · 20 behavioral test cases**
 
-The knowledge modules are written in Brazilian Portuguese. Claude reads them and is instructed to deliver the copy in the language of your request.
+Formerly published as Mestre da Copy (Portuguese). Copy is delivered in the language of your request.
 
-## Included copywriting skills
+## Who it is for
 
-| Skill | What it does |
-|---|---|
-| `copy` | Commercial copy, offers and positioning |
-| `ads` | Meta Ads and Google Ads creatives |
-| `landing` | Landing pages and sales pages |
-| `email` | Email marketing |
-| `sales` | Sales messages, outreach and objections |
-| `social` | Posts, carousels and Stories |
-| `video` | Reels, Shorts and TikTok scripts |
-| `blog` | Blog posts and guides |
-| `seo` | Keyword research and SEO audit |
-| `reddit` | Reddit and community replies |
-| `campaign` | Campaigns and editorial calendar |
-| `team-plan` | Editorial planning with agents |
-| `brand-setup` | Brand voice, audience and offer setup |
-| `review` | Editorial review before publishing |
-| `learn` | Save writing rules from feedback |
-| `mestre-da-copy` | Core: hybrid tasks and profile selection |
+Writers, freelancers, creators, marketing teams, founders and agencies who produce content regularly, manage brands, need consistency across formats or want their feedback to stick between sessions. It does not guarantee conversion, virality, ranking or revenue, and it does not replace human review.
 
 ## Installation
 
 In Claude Code 2.1.275 or later:
 
 ```text
-/plugin install mestre-da-copy --marketplace juciely/Mestre-Da-Copy
+/plugin install copywriting-master --marketplace juciely/copywriting-master
 ```
 
 In earlier versions:
 
 ```text
-/plugin marketplace add juciely/Mestre-Da-Copy
-/plugin install mestre-da-copy@mestre-da-copy
+/plugin marketplace add juciely/copywriting-master
+/plugin install copywriting-master@copywriting-master
 ```
 
-On Claude web, zip the `skills/mestre-da-copy` folder (keeping all its files together) and upload it as a skill. Slash commands and agents are Claude Code features.
+Manual installation:
+
+```bash
+git clone https://github.com/juciely/copywriting-master.git
+cd copywriting-master
+claude --plugin-dir .
+```
+
+On Claude web, zip the `skills/copywriting-master` folder (keeping all its files together) and upload it as a skill. Slash commands and agents are Claude Code features.
 
 ## Quick start
 
 ```text
-/mestre-da-copy:brand-setup
+/copywriting-master:brand-setup
 My brand sells business organization consulting.
 Audience: small business owners.
 Voice: direct, strategic, warm, no jargon.
@@ -55,32 +46,83 @@ Do not invent prices or results.
 ```
 
 ```text
-/mestre-da-copy:social
+/copywriting-master:social
 Write a 6-slide Instagram carousel about content planning, with a caption and one CTA.
 ```
 
 ```text
-/mestre-da-copy:review
+/copywriting-master:review
 Review the previous copy. Remove vague phrasing and unsupported claims.
 ```
 
+## Commands
+
+| Command | Use it for |
+|---|---|
+| `/copywriting-master:ads` | Ad copywriting for Meta and Google Ads |
+| `/copywriting-master:blog` | Blog posts, news and guides |
+| `/copywriting-master:brand-setup` | Brand voice and audience setup |
+| `/copywriting-master:campaign` | Marketing campaigns and content calendar |
+| `/copywriting-master:copy` | Commercial copywriting, offers and positioning |
+| `/copywriting-master:email` | Email marketing copywriting |
+| `/copywriting-master:landing` | Landing page and sales page copy |
+| `/copywriting-master:learn` | Learn writing rules from feedback |
+| `/copywriting-master:reddit` | Reddit and community replies |
+| `/copywriting-master:review` | Copy editing, review and audit |
+| `/copywriting-master:sales` | Sales messages, outreach and objection handling |
+| `/copywriting-master:seo` | SEO content audit and keyword research |
+| `/copywriting-master:social` | Social media posts, carousels and Stories |
+| `/copywriting-master:team-plan` | Editorial planning with agents |
+| `/copywriting-master:video` | Short video scripts for Reels, Shorts and TikTok |
+| `/copywriting-master:copywriting-master` | Core: hybrid tasks and profile selection |
+
+## Brand memory
+
+```text
+writing-context/
+├── voice.md          # tone, vocabulary, rhythm, examples
+├── anti-patterns.md  # mistakes to avoid and alternatives
+├── product.md        # facts, terms, limits and proof
+├── audience.md       # audience, needs and positioning
+├── sources.md        # real sources and links
+└── examples.md       # authorized, approved examples
+```
+
+These files are read on demand. Keep separate folders for separate brands, use `learn` to record rules from feedback, and never publish this folder with client data.
+
 ## How it works
 
-A core skill selects a profile and loads only the relevant modules out of 64, covering voice, copywriting, marketing psychology, strategy, SEO, formats, research and quality. Four agents (strategist, researcher, writer, reviewer) handle complex tasks. Brand context lives in local Markdown files under `writing-context/`, so you do not have to repeat it in every session.
+```mermaid
+flowchart TD
+  A[Brief and brand files] --> B[Profile and module selection]
+  B --> C[Strategist: intent, audience, plan]
+  C --> D[Researcher: facts and gaps]
+  D --> E[Writer: copy and structure]
+  E --> F[Reviewer: facts, voice, rejection gate]
+  F --> G[Final text and separate open items]
+```
+
+Simple tasks run without separate agents. The core loads only the modules each profile needs, across eight groups: voice, copywriting, psychology, strategy, SEO, formats, research and quality.
+
+## Validation and limits
+
+```bash
+python tests/validate.py
+```
+
+The script runs static and lexical checks only. The 20 behavioral cases in `tests/editorial-fixtures.json` have not all been run, and output quality in each language has not been systematically tested.
 
 ## FAQ
 
-**Does it work in languages other than Portuguese?** The skills instruct Claude to write in the language of your request. The internal modules are in Portuguese, and output in other languages has not been systematically tested.
-
 **Is it free?** The plugin is free under the MIT license. Using Claude Code depends on your Anthropic plan or account.
 
-**Does it guarantee sales or rankings?** No. It aims at editorial quality and strategic fit, and it does not replace human review.
+**Does it write in languages other than English?** The skills tell Claude to write in the language of your request.
 
 **Does it publish or generate images and video?** No. It writes copy, scripts and creative direction.
 
 ## Author
 
-Created by Juciely Soares de Souza (Maju), [Maju Mídia](https://majumarketing.com.br). Full documentation in [Portuguese](README.pt-BR.md).
+Created by Juciely Soares de Souza (Maju), [Maju Mídia](https://majumarketing.com.br).
 
 ## License
 

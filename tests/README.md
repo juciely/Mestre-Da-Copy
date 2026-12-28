@@ -1,7 +1,7 @@
-# Testes editoriais 2.0
+# Editorial tests
 
-Execute python tests/validate.py na raiz descompactada para checar manifesto, módulos, roteamento, atalhos, agentes, templates, fixtures e padrões lexicais. O script usa somente Python padrão e não envia dados à rede. As seis amostras lexicais são exemplos escritos, não saídas de execução do Claude.
+Run python tests/validate.py from the repository root to check the manifest, modules, routing, shortcuts, agents, templates, fixtures and lexical patterns. The script uses only the Python standard library and sends no data over the network. The six lexical samples are written examples, not outputs from running Claude.
 
-Para regressão comportamental real, inicie o Claude Code com o plugin carregado, crie um projeto temporário sem dados privados e execute os 20 prompts de editorial-fixtures.json usando o perfil /mestre-da-copy:<profile>. Compare cada saída ao campo expected, confirme que o fluxo carregou os módulos selecionados quando observável, e registre PASS/FAIL com evidência. Para brand-setup e learn, verifique arquivos locais e ausência de sobrescrita. Para team-plan, verifique que não produziu peça final indevida. Não reporte teste nativo se não houve execução.
+For real behavioral regression, start Claude Code with the plugin loaded, create a temporary project with no private data and run the 20 prompts in editorial-fixtures.json with the /copywriting-master:<profile> profile. Compare each output with the expected field, confirm that the selected modules were loaded when observable, and record PASS/FAIL with evidence. For brand-setup and learn, check the local files and that nothing was overwritten. For team-plan, check that no final piece was produced. Do not report a native test that did not run.
 
-A análise lexical é deliberadamente estreita: não detecta toda promessa enganosa, ironia, contexto, citação legítima ou qualidade estratégica. Use auditoria humana ou independente para avaliar casos reais.
+The lexical check is deliberately narrow: it does not catch every misleading promise, irony, context, legitimate quote or strategic quality. Use human or independent review for real cases.

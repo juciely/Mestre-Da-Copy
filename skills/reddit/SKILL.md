@@ -1,10 +1,10 @@
 ---
 name: reddit
-description: "Respostas no Reddit e comunidades; perfil de escrita do sistema Mestre da Copy. Reddit and community replies."
+description: "Reddit and community replies. Writing profile of the Copywriting Master system."
 ---
-# Respostas no Reddit e comunidades
-Ler e seguir o núcleo compartilhado em ${CLAUDE_PLUGIN_ROOT}/skills/mestre-da-copy/SKILL.md e ${CLAUDE_PLUGIN_ROOT}/skills/mestre-da-copy/profiles.md. Resolver os arquivos de referência pela mesma pasta do núcleo, não pelo diretório atual do usuário. Selecionar o perfil reddit e aplicar a rotina obrigatória antes de produzir texto. Usar os módulos primários pertinentes e acionar condicionais conforme profiles.md; não carregar todos os módulos. Para dúvidas, consultar module-index.md no núcleo.
-Priorize resposta útil, sem promoção disfarçada.
-Se o núcleo não estiver acessível, avisar antes de afirmar que suas regras foram aplicadas.
+# Reddit and community replies
+Read and follow the shared core at ${CLAUDE_PLUGIN_ROOT}/skills/copywriting-master/SKILL.md and ${CLAUDE_PLUGIN_ROOT}/skills/copywriting-master/profiles.md. Resolve reference files from the core's folder, not the user's current directory. Select the reddit profile and apply the required routine before producing text. Use the relevant primary modules and load conditional ones per profiles.md; do not load every module. When in doubt, check module-index.md in the core.
+Prioritize a useful answer, with no disguised promotion.
+If the core is not accessible, say so before claiming its rules were applied.
 
-Pedido do usuário: $ARGUMENTS
+User request: $ARGUMENTS

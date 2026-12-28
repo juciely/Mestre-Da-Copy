@@ -1,32 +1,32 @@
 [
   {
     "id": "copy-ok",
-    "text": "Ideias dispersas podem dificultar a produção. Conheça o curso online de quatro semanas e solicite a ementa.",
+    "text": "Scattered ideas can make production harder. See the four-week online course and request the syllabus.",
     "pass": true
   },
   {
     "id": "copy-reject",
-    "text": "Não é só um curso, é uma revolução! Garanta resultados em 7 dias.",
+    "text": "It's not just a course, it's a revolution! Guaranteed results in 7 days.",
     "pass": false
   },
   {
     "id": "blog-ok",
-    "text": "Comece pelo objetivo da publicação. Registre data, canal e tema em uma planilha.",
+    "text": "Start with the goal of the post. Record date, channel and topic in a spreadsheet.",
     "pass": true
   },
   {
     "id": "voice-reject",
-    "text": "Desbloqueie seu potencial com uma ferramenta revolucionária.",
+    "text": "Unlock your potential with a revolutionary tool.",
     "pass": false
   },
   {
     "id": "review-reject",
-    "text": "Nossa solução garante dobrar seu faturamento.",
+    "text": "Our solution is guaranteed to double your revenue.",
     "pass": false
   },
   {
     "id": "social-ok",
-    "text": "Escolha uma oferta e apresente a uma pessoa real. Use as dúvidas para ajustar sua comunicação.",
+    "text": "Pick one offer and present it to a real person. Use their questions to adjust your message.",
     "pass": true
   }
 ]
